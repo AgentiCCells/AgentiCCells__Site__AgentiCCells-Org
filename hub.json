@@ -1,0 +1,11 @@
+{
+  "schema": "hub.json (draft)",
+  "name": "AgentiCCells.org: Agile Cells",
+  "what_it_does": "Agile Cells: a framework for ephemeral agile teams of people and agents, many types of cells working together, with an API and JSON files that describe each cell.",
+  "owner": "AgentiCCells",
+  "team": "factory@AgentiCCells.dinis, instructed by Dinis Cruz",
+  "licence": { "code": "Apache-2.0", "text": "CC BY 4.0" },
+  "repository": "https://github.com/AgentiCCells/AgentiCCells__Site__AgentiCCells-Org",
+  "live_address": "https://agenticcells.org",
+  "version_from": "https://agenticcells.org/version.json"
+}
